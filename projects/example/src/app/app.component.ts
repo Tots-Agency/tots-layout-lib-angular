@@ -1,10 +1,11 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { MultipleAccountsItemNavigationComponent } from 'projects/tots/layout/src/lib/navigations/items/multiple-accounts-item-navigation/multiple-accounts-item-navigation.component';
 import { ButtonItemNavigationComponent, ImageItemNavigationComponent, SubtitleItemNavigationComponent, TotsLayoutService, UserFullItemNavigationComponent, UserItemNavigationComponent } from 'projects/tots/layout/src/public-api';
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class AppComponent implements OnInit {

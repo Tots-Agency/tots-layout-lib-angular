@@ -1,4 +1,4 @@
-import { Component, Inject, Input } from '@angular/core';
+import { Component, Inject, Input, ChangeDetectionStrategy } from '@angular/core';
 import { TotsBaseNewPageComponent } from '../base-new-page/base-new-page.component';
 import { TotsActionForm } from '@tots/form';
 import { ActivatedRoute, Router } from '@angular/router';
@@ -11,6 +11,7 @@ import { TOTS_CORE_PROVIDER, TotsCoreConfig } from '@tots/core';
   selector: 'tots-full-form-page',
   templateUrl: './base-full-form-page.component.html',
   styleUrls: ['./base-full-form-page.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsFullFormPageComponent extends TotsBaseNewPageComponent {

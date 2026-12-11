@@ -1,4 +1,4 @@
-import { Component, OnInit, ViewChild } from '@angular/core';
+import { Component, OnInit, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { CheckboxColumnComponent, MoreMenuColumnComponent, StringColumnComponent, TotsActionTable, TotsTableApiComponent, TotsTableApiConfig } from '@tots/table';
 import { TotsBaseCrudPageComponent } from 'projects/tots/crud-page/src/public-api';
 import { TestService } from '../../services/test.service';
@@ -9,6 +9,7 @@ import { TotsBreadcrumbItem } from '@tots/layout';
   selector: 'app-test-crud',
   templateUrl: './test-crud.component.html',
   styleUrls: ['./test-crud.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TestCrudComponent implements OnInit {

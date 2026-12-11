@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output, ViewChild } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { TotsActionForm, TotsFieldForm, TotsFormComponent } from '@tots/form';
 import { TotsBreadcrumbItem } from '@tots/layout';
 
@@ -6,6 +6,7 @@ import { TotsBreadcrumbItem } from '@tots/layout';
   selector: 'tots-base-new-page',
   templateUrl: './base-new-page.component.html',
   styleUrls: ['./base-new-page.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsBaseNewPageComponent {

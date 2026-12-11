@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TotsLayoutService } from '../../services/tots-layout.service';
 import { TotsItemNavigation } from '../../entities/tots-item-navigation';
 
@@ -6,6 +6,7 @@ import { TotsItemNavigation } from '../../entities/tots-item-navigation';
   selector: 'tots-left-sidebar',
   templateUrl: './tots-left-sidebar.component.html',
   styleUrls: ['./tots-left-sidebar.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsLeftSidebarComponent {

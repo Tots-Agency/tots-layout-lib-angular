@@ -1,4 +1,4 @@
-import { Component, Inject } from '@angular/core';
+import { Component, Inject, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialogRef, MAT_DIALOG_DATA } from '@angular/material/dialog';
 import { TotsConfirmModalConfig } from '../../entities/tots-confirm-modal-config';
 
@@ -6,6 +6,7 @@ import { TotsConfirmModalConfig } from '../../entities/tots-confirm-modal-config
   selector: 'tots-confirm-modal',
   templateUrl: './tots-confirm-modal.component.html',
   styleUrls: ['./tots-confirm-modal.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsConfirmModalComponent {

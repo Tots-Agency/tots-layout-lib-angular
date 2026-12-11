@@ -3,17 +3,19 @@
   "compileOnSave": false,
   "compilerOptions": {
     "paths": {
+      "projects/*": [
+        "./projects/*"
+      ],
       "@tots/confirm-modal": [
-        "dist/tots/confirm-modal"
+        "./dist/tots/confirm-modal"
       ],
       "@tots/crud-page": [
-        "dist/tots/crud-page"
+        "./dist/tots/crud-page"
       ],
       "@tots/layout": [
-        "dist/tots/layout"
+        "./dist/tots/layout"
       ]
     },
-    "baseUrl": "./",
     "outDir": "./dist/out-tsc",
     "forceConsistentCasingInFileNames": true,
     "strict": true,
@@ -23,7 +25,6 @@
     "noFallthroughCasesInSwitch": true,
     "sourceMap": true,
     "declaration": false,
-    "downlevelIteration": true,
     "experimentalDecorators": true,
     "moduleResolution": "bundler",
     "importHelpers": true,

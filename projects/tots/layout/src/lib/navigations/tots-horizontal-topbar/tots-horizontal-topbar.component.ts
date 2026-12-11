@@ -1,4 +1,4 @@
-import { Component, DestroyRef, Input, OnInit } from '@angular/core';
+import { Component, DestroyRef, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { TotsBaseLayoutConfig } from '../../entities/tots-base-layout-config';
 import { TotsItemNavigation } from '../../entities/tots-item-navigation';
 import { TotsLayoutService } from '../../services/tots-layout.service';
@@ -8,6 +8,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
   selector: 'tots-horizontal-topbar',
   templateUrl: './tots-horizontal-topbar.component.html',
   styleUrls: ['./tots-horizontal-topbar.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsHorizontalTopbarComponent implements OnInit {

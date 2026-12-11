@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output, ViewChild, ViewEncapsulation } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ViewChild, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl } from '@angular/forms';
 import { TotsFilterBoxConfig, TotsItemSelectedFilter } from '@tots/filter-box';
 import { TotsBreadcrumbItem } from '@tots/layout';
@@ -9,6 +9,7 @@ import { TotsActionTable, TotsTableApiComponent, TotsTableApiConfig } from '@tot
   templateUrl: './base-crud-page.component.html',
   styleUrls: ['./base-crud-page.component.scss'],
   encapsulation: ViewEncapsulation.None,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsBaseCrudPageComponent {

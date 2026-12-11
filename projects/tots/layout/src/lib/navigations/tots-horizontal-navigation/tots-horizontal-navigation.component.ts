@@ -1,4 +1,4 @@
-import { Component, DestroyRef, OnInit } from '@angular/core';
+import { Component, DestroyRef, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { TotsItemNavigation } from '../../entities/tots-item-navigation';
 import { TotsLayoutService } from '../../services/tots-layout.service';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
@@ -7,6 +7,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
   selector: 'tots-horizontal-navigation',
   templateUrl: './tots-horizontal-navigation.component.html',
   styleUrls: ['./tots-horizontal-navigation.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsHorizontalNavigationComponent implements OnInit {

@@ -1,4 +1,4 @@
-import { Component, OnInit, DestroyRef } from '@angular/core';
+import { Component, OnInit, DestroyRef, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { TotsBaseLayoutConfig } from '../../entities/tots-base-layout-config';
@@ -7,6 +7,7 @@ import { TotsBaseLayoutConfig } from '../../entities/tots-base-layout-config';
   selector: 'tots-modern-layout',
   templateUrl: './modern-layout.component.html',
   styleUrls: ['./modern-layout.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ModernLayoutComponent implements OnInit {

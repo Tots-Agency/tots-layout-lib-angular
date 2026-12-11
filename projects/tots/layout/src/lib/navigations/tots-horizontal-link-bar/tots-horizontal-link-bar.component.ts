@@ -1,4 +1,4 @@
-import { Component, DestroyRef, OnInit } from '@angular/core';
+import { Component, DestroyRef, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { TotsLinkItem } from '../../entities/tots-link-item';
 import { TotsLayoutService } from '../../services/tots-layout.service';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
@@ -7,6 +7,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
   selector: 'tots-horizontal-link-bar',
   templateUrl: './tots-horizontal-link-bar.component.html',
   styleUrls: ['./tots-horizontal-link-bar.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsHorizontalLinkBarComponent implements OnInit {

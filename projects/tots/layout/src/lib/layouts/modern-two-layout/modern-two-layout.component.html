@@ -2,5 +2,5 @@
     <tots-horizontal-topbar></tots-horizontal-topbar>
     <tots-horizontal-link-bar></tots-horizontal-link-bar>
     <router-outlet></router-outlet>
-    <tots-simple-footer [text]="config?.footer"></tots-simple-footer>
+    <tots-simple-footer [text]="$safeNavigationMigration(config?.footer)"></tots-simple-footer>
 </div>

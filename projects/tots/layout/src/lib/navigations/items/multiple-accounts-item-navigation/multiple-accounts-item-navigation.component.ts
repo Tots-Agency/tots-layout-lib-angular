@@ -1,10 +1,11 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { TotsLayoutService } from '../../../services/tots-layout.service';
 
 @Component({
   selector: 'tots-multiple-accounts-item-navigation',
   templateUrl: './multiple-accounts-item-navigation.component.html',
   styleUrls: ['./multiple-accounts-item-navigation.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class MultipleAccountsItemNavigationComponent {
